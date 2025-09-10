@@ -1,5 +1,5 @@
 pipeline {
-  agent { label: worker01 }
+  agent { label 'worker01' }
   environment {
     RESOURCE_GROUP = 'myResourceGroup'            
     WEBAPP_NAME = 'demo-web-app-25'             
@@ -86,3 +86,4 @@ pipeline {
     }
   }
 }
+
